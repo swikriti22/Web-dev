@@ -1,0 +1,12 @@
+:root {
+    --primary-color: lightblue;
+}
+
+ol {
+    list-style-type: decimal;
+}
+ol li::first-letter{
+    color: var(--primary-color);
+    font-size: 1.5em;
+    font-weight: bold;
+}

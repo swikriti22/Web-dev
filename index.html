@@ -4,6 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --primary-color: beige;
+            --secondary-color: lightblue;
+            --third-color: skyblue;
+        }
+        body{
+            font-family: monos;
+            background-color: var(--primary-color);
+        }
+        #para1{
+            color: palevioletred;
+        }
+        #para2 {
+            color: hotpink;
+        }
+        #para3 {
+            color:plum;
+        }
+
+        .text-bold {
+            font-weight: bold;
+        }
+        .ittalic {
+            font-style: italic;
+        }
+        .green {
+            color: green;
+        }
+        .card {
+            border: 1px solid black;
+            border-radius: 4px;
+            width: 200px;
+
+            border-radius: 10px;
+            text-align: center;
+        }
+        .text-bold {
+            font-weight: bold;
+        }
+        .card-actor .card-name{
+            background-color: lightblue;
+            color: brown;
+           
+          
+        }
+        .card-actress {
+            background-color: lightpink;
+        }
+        
+    </style>
 </head>
 <body>
     this is a test.
@@ -13,5 +65,36 @@
     <h4>4th heading</h4>
     <h5>5th heading</h5>
     <h6>6th heading</h6>
+    <p>this is web dev class</p>
+    <p> line<br> break</p>
+    <p> swi &nbsp; kriti</p>
+    <a href="https://www.google.com">Google</a><br>
+    <a href="https://www.google.com" target="_blank">Google</a>
+    <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google Logo">
+    <p id="para1">this is para1</p>
+    <p id="para2">this is para2</p>
+    <p id="para3">this is para3</p>
+    <p id="para4" class="text-bold ittalic green" >this is para4</p>
+        <div class="card">
+        <div class="content">
+        <p class="text-bold">this is para5</p>
+        <p>this is para6</p>
+        </div>
+    </div>
+    <div class="card card-actor">
+    <div class="content">
+    <p class="card-name">Anmol Kc</p>
+    <class="card-profession"> babbal Hero</p>
+    </div>
+    </div>
+    
+<div class="card card-actress">
+<div class="content">
+<p class="card-name">Swastima Khadka</p>
+<class="card-profession">Nepali Heroine</p>
+</class>
+</div>
+</div>
+  
 </body>
 </html>
